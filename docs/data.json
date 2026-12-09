@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-08T21:34:29",
-  "run_date": "2026-12-08",
+  "generated_at": "2026-12-09T17:24:00",
+  "run_date": "2026-12-09",
   "paper_capital_inr": 100000,
   "summary": {
     "open_positions": 2,
@@ -25,30 +25,19 @@
       "note": "peak at h5 but half2 turns negative by h6 - exit early",
       "horizon_tag": "long_horizon",
       "signal_source": "baseline_pearson",
-      "latest_run_date": "2026-12-08",
-      "latest_run_timestamp": "2026-12-08T21:34",
+      "latest_run_date": "2026-12-09",
+      "latest_run_timestamp": "2026-12-09T17:23",
       "latest_is_intraday": true,
-      "latest_commodity_pct_change": -0.09,
-      "progress_to_threshold": 0.06,
+      "latest_commodity_pct_change": 0.269,
+      "progress_to_threshold": 0.179,
       "cumulative_window_days": 3,
-      "latest_cumulative_pct_change": 0.278,
+      "latest_cumulative_pct_change": 0.634,
       "cumulative_threshold_pct": 2.598,
-      "cumulative_progress": 0.107,
-      "heat_score": 0.107,
+      "cumulative_progress": 0.244,
+      "heat_score": 0.244,
       "triggered_today": false,
       "open_trade": null,
       "signal_history": [
-        {
-          "run_date": "2026-11-20",
-          "run_timestamp": "2026-11-20T16:21",
-          "is_intraday": true,
-          "commodity_pct_change": -3.601,
-          "threshold_pct": 1.5,
-          "progress_to_threshold": 2.401,
-          "triggered": true,
-          "cumulative_pct_change": -8.059,
-          "cumulative_progress": 3.102
-        },
         {
           "run_date": "2026-11-20",
           "run_timestamp": "2026-11-20T17:15",
@@ -917,6 +906,17 @@
           "triggered": false,
           "cumulative_pct_change": 0.278,
           "cumulative_progress": 0.107
+        },
+        {
+          "run_date": "2026-12-09",
+          "run_timestamp": "2026-12-09T17:23",
+          "is_intraday": true,
+          "commodity_pct_change": 0.269,
+          "threshold_pct": 1.5,
+          "progress_to_threshold": 0.179,
+          "triggered": false,
+          "cumulative_pct_change": 0.634,
+          "cumulative_progress": 0.244
         }
       ]
     },
@@ -933,16 +933,16 @@
       "note": "peak at h3, half2 decays after h6",
       "horizon_tag": "long_horizon",
       "signal_source": "baseline_pearson",
-      "latest_run_date": "2026-12-08",
-      "latest_run_timestamp": "2026-12-08T21:34",
+      "latest_run_date": "2026-12-09",
+      "latest_run_timestamp": "2026-12-09T17:23",
       "latest_is_intraday": true,
-      "latest_commodity_pct_change": 1.234,
-      "progress_to_threshold": 0.411,
+      "latest_commodity_pct_change": 2.262,
+      "progress_to_threshold": 0.754,
       "cumulative_window_days": 3,
-      "latest_cumulative_pct_change": -1.613,
+      "latest_cumulative_pct_change": 0.563,
       "cumulative_threshold_pct": 5.196,
-      "cumulative_progress": 0.311,
-      "heat_score": 0.411,
+      "cumulative_progress": 0.108,
+      "heat_score": 0.754,
       "triggered_today": false,
       "open_trade": {
         "id": 2,
@@ -966,17 +966,6 @@
       "signal_history": [
         {
           "run_date": "2026-11-20",
-          "run_timestamp": "2026-11-20T16:21",
-          "is_intraday": true,
-          "commodity_pct_change": -6.065,
-          "threshold_pct": 3.0,
-          "progress_to_threshold": 2.022,
-          "triggered": true,
-          "cumulative_pct_change": -11.965,
-          "cumulative_progress": 2.303
-        },
-        {
-          "run_date": "2026-11-20",
           "run_timestamp": "2026-11-20T17:15",
           "is_intraday": true,
           "commodity_pct_change": -7.25,
@@ -1843,6 +1832,17 @@
           "triggered": false,
           "cumulative_pct_change": -1.613,
           "cumulative_progress": 0.311
+        },
+        {
+          "run_date": "2026-12-09",
+          "run_timestamp": "2026-12-09T17:23",
+          "is_intraday": true,
+          "commodity_pct_change": 2.262,
+          "threshold_pct": 3.0,
+          "progress_to_threshold": 0.754,
+          "triggered": false,
+          "cumulative_pct_change": 0.563,
+          "cumulative_progress": 0.108
         }
       ]
     },
@@ -1859,16 +1859,16 @@
       "note": "most durable pair found - keeps growing to h7+ in both halves",
       "horizon_tag": "long_horizon",
       "signal_source": "baseline_pearson",
-      "latest_run_date": "2026-12-08",
-      "latest_run_timestamp": "2026-12-08T21:34",
+      "latest_run_date": "2026-12-09",
+      "latest_run_timestamp": "2026-12-09T17:23",
       "latest_is_intraday": true,
-      "latest_commodity_pct_change": 1.234,
-      "progress_to_threshold": 0.411,
+      "latest_commodity_pct_change": 2.262,
+      "progress_to_threshold": 0.754,
       "cumulative_window_days": 3,
-      "latest_cumulative_pct_change": -1.613,
+      "latest_cumulative_pct_change": 0.563,
       "cumulative_threshold_pct": 5.196,
-      "cumulative_progress": 0.311,
-      "heat_score": 0.411,
+      "cumulative_progress": 0.108,
+      "heat_score": 0.754,
       "triggered_today": false,
       "open_trade": {
         "id": 3,
@@ -1892,17 +1892,6 @@
       "signal_history": [
         {
           "run_date": "2026-11-20",
-          "run_timestamp": "2026-11-20T16:21",
-          "is_intraday": true,
-          "commodity_pct_change": -6.065,
-          "threshold_pct": 3.0,
-          "progress_to_threshold": 2.022,
-          "triggered": true,
-          "cumulative_pct_change": -11.965,
-          "cumulative_progress": 2.303
-        },
-        {
-          "run_date": "2026-11-20",
           "run_timestamp": "2026-11-20T17:15",
           "is_intraday": true,
           "commodity_pct_change": -7.25,
@@ -2769,6 +2758,17 @@
           "triggered": false,
           "cumulative_pct_change": -1.613,
           "cumulative_progress": 0.311
+        },
+        {
+          "run_date": "2026-12-09",
+          "run_timestamp": "2026-12-09T17:23",
+          "is_intraday": true,
+          "commodity_pct_change": 2.262,
+          "threshold_pct": 3.0,
+          "progress_to_threshold": 0.754,
+          "triggered": false,
+          "cumulative_pct_change": 0.563,
+          "cumulative_progress": 0.108
         }
       ]
     },
@@ -2785,30 +2785,19 @@
       "note": "fast peak at h2, stable both halves, mild erosion after h7",
       "horizon_tag": "short_horizon",
       "signal_source": "baseline_pearson",
-      "latest_run_date": "2026-12-08",
-      "latest_run_timestamp": "2026-12-08T21:34",
+      "latest_run_date": "2026-12-09",
+      "latest_run_timestamp": "2026-12-09T17:23",
       "latest_is_intraday": true,
-      "latest_commodity_pct_change": 2.148,
-      "progress_to_threshold": 1.074,
+      "latest_commodity_pct_change": 2.826,
+      "progress_to_threshold": 1.413,
       "cumulative_window_days": 3,
-      "latest_cumulative_pct_change": -0.561,
+      "latest_cumulative_pct_change": 1.434,
       "cumulative_threshold_pct": 3.464,
-      "cumulative_progress": 0.162,
-      "heat_score": 1.074,
+      "cumulative_progress": 0.414,
+      "heat_score": 1.413,
       "triggered_today": true,
       "open_trade": null,
       "signal_history": [
-        {
-          "run_date": "2026-11-20",
-          "run_timestamp": "2026-11-20T16:21",
-          "is_intraday": true,
-          "commodity_pct_change": -2.16,
-          "threshold_pct": 2.0,
-          "progress_to_threshold": 1.08,
-          "triggered": true,
-          "cumulative_pct_change": -7.907,
-          "cumulative_progress": 2.283
-        },
         {
           "run_date": "2026-11-20",
           "run_timestamp": "2026-11-20T17:15",
@@ -3677,6 +3666,17 @@
           "triggered": true,
           "cumulative_pct_change": -0.561,
           "cumulative_progress": 0.162
+        },
+        {
+          "run_date": "2026-12-09",
+          "run_timestamp": "2026-12-09T17:23",
+          "is_intraday": true,
+          "commodity_pct_change": 2.826,
+          "threshold_pct": 2.0,
+          "progress_to_threshold": 1.413,
+          "triggered": true,
+          "cumulative_pct_change": 1.434,
+          "cumulative_progress": 0.414
         }
       ]
     },
@@ -3693,30 +3693,19 @@
       "note": "reverses hard after h7 in both halves - exit early",
       "horizon_tag": "long_horizon",
       "signal_source": "baseline_pearson",
-      "latest_run_date": "2026-12-08",
-      "latest_run_timestamp": "2026-12-08T21:34",
+      "latest_run_date": "2026-12-09",
+      "latest_run_timestamp": "2026-12-09T17:23",
       "latest_is_intraday": true,
-      "latest_commodity_pct_change": 2.148,
-      "progress_to_threshold": 1.074,
+      "latest_commodity_pct_change": 2.826,
+      "progress_to_threshold": 1.413,
       "cumulative_window_days": 3,
-      "latest_cumulative_pct_change": -0.561,
+      "latest_cumulative_pct_change": 1.434,
       "cumulative_threshold_pct": 3.464,
-      "cumulative_progress": 0.162,
-      "heat_score": 1.074,
+      "cumulative_progress": 0.414,
+      "heat_score": 1.413,
       "triggered_today": true,
       "open_trade": null,
       "signal_history": [
-        {
-          "run_date": "2026-11-20",
-          "run_timestamp": "2026-11-20T16:21",
-          "is_intraday": true,
-          "commodity_pct_change": -2.16,
-          "threshold_pct": 2.0,
-          "progress_to_threshold": 1.08,
-          "triggered": true,
-          "cumulative_pct_change": -7.907,
-          "cumulative_progress": 2.283
-        },
         {
           "run_date": "2026-11-20",
           "run_timestamp": "2026-11-20T17:15",
@@ -4585,6 +4574,17 @@
           "triggered": true,
           "cumulative_pct_change": -0.561,
           "cumulative_progress": 0.162
+        },
+        {
+          "run_date": "2026-12-09",
+          "run_timestamp": "2026-12-09T17:23",
+          "is_intraday": true,
+          "commodity_pct_change": 2.826,
+          "threshold_pct": 2.0,
+          "progress_to_threshold": 1.413,
+          "triggered": true,
+          "cumulative_pct_change": 1.434,
+          "cumulative_progress": 0.414
         }
       ]
     },
@@ -4601,30 +4601,19 @@
       "note": "weakest of the six, decays after h7",
       "horizon_tag": "long_horizon",
       "signal_source": "baseline_pearson",
-      "latest_run_date": "2026-12-08",
-      "latest_run_timestamp": "2026-12-08T21:34",
+      "latest_run_date": "2026-12-09",
+      "latest_run_timestamp": "2026-12-09T17:23",
       "latest_is_intraday": true,
-      "latest_commodity_pct_change": 2.148,
-      "progress_to_threshold": 1.074,
+      "latest_commodity_pct_change": 2.826,
+      "progress_to_threshold": 1.413,
       "cumulative_window_days": 3,
-      "latest_cumulative_pct_change": -0.561,
+      "latest_cumulative_pct_change": 1.434,
       "cumulative_threshold_pct": 3.464,
-      "cumulative_progress": 0.162,
-      "heat_score": 1.074,
+      "cumulative_progress": 0.414,
+      "heat_score": 1.413,
       "triggered_today": true,
       "open_trade": null,
       "signal_history": [
-        {
-          "run_date": "2026-11-20",
-          "run_timestamp": "2026-11-20T16:21",
-          "is_intraday": true,
-          "commodity_pct_change": -2.16,
-          "threshold_pct": 2.0,
-          "progress_to_threshold": 1.08,
-          "triggered": true,
-          "cumulative_pct_change": -7.907,
-          "cumulative_progress": 2.283
-        },
         {
           "run_date": "2026-11-20",
           "run_timestamp": "2026-11-20T17:15",
@@ -5493,6 +5482,17 @@
           "triggered": true,
           "cumulative_pct_change": -0.561,
           "cumulative_progress": 0.162
+        },
+        {
+          "run_date": "2026-12-09",
+          "run_timestamp": "2026-12-09T17:23",
+          "is_intraday": true,
+          "commodity_pct_change": 2.826,
+          "threshold_pct": 2.0,
+          "progress_to_threshold": 1.413,
+          "triggered": true,
+          "cumulative_pct_change": 1.434,
+          "cumulative_progress": 0.414
         }
       ]
     }
