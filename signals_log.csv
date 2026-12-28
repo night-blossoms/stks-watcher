@@ -2963,3 +2963,9 @@ run_date,commodity,commodity_pct_change,window_days,stock,direction_rule,thresho
 2026-12-28,copper,0.192,1,HINDALCO.NS,positive,2.0,False,,2026-12-28T13:42,True,1.429,3.0,3.464,0.413
 2026-12-28,copper,0.192,1,HINDCOPPER.NS,positive,2.0,False,,2026-12-28T13:42,True,1.429,3.0,3.464,0.413
 2026-12-28,copper,0.192,1,VEDL.NS,positive,2.0,False,,2026-12-28T13:42,True,1.429,3.0,3.464,0.413
+2026-12-28,gold,-1.33,1,MUTHOOTFIN.NS,positive,1.5,False,,2026-12-28T14:51,True,-0.252,3.0,2.598,0.097
+2026-12-28,silver,-1.282,1,HINDZINC.NS,positive,3.0,False,,2026-12-28T14:51,True,2.204,3.0,5.196,0.424
+2026-12-28,silver,-1.282,1,VEDL.NS,positive,3.0,False,,2026-12-28T14:51,True,2.204,3.0,5.196,0.424
+2026-12-28,copper,-0.018,1,HINDALCO.NS,positive,2.0,False,,2026-12-28T14:51,True,1.216,3.0,3.464,0.351
+2026-12-28,copper,-0.018,1,HINDCOPPER.NS,positive,2.0,False,,2026-12-28T14:51,True,1.216,3.0,3.464,0.351
+2026-12-28,copper,-0.018,1,VEDL.NS,positive,2.0,False,,2026-12-28T14:51,True,1.216,3.0,3.464,0.351
